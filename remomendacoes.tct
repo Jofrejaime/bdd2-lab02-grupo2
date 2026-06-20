@@ -1,0 +1,45 @@
+Bom dia , professor @⁨Prof. Judson Paiva⁩ .
+
+Estamos a discutir sobre o laboratório, e nos deparamos com uma dúvida!
+Se chegarmos a conclusão de que a BD disponibilizada não está bem normalizada, temos permissão para normalizar? 
+
+Mas precisamente adicionar uma tabela, caso necessário... ‎<Esta mensagem foi editada> 📌Passos para executar o script do DataSet MercadoKwanza
+
+Antes de executar o script SQL, é necessário aumentar o tempo limite de execução no MySQL Workbench para evitar interrupções durante a importação dos dados. ‎<Esta mensagem foi editada> 1. Alterar o tempo limite de execução
+
+No MySQL Workbench:
+
+Aceda ao menu Edit → Preferences.
+Selecione SQL Editor.
+Localize as duas últimas opções relacionadas ao tempo limite (DBMS connection read timeout e DBMS connection timeout).
+Altere os valores de 30 e 60 segundos para 1200 segundos.
+Clique em Apply e reinicie a conexão com a base de dados. ‎<Esta mensagem foi editada> 2. Executar o script
+
+Após alterar os tempos limite, execute o ficheiro _merc
+
+*1. Alterar o tempo limite de execução*
+
+No MySQL Workbench:
+
+Aceda ao menu Edit → Preferences.
+Selecione SQL Editor.
+Localize as duas últimas opções relacionadas ao tempo limite (DBMS connection read timeout e DBMS connection timeout).
+Altere os valores de 30 e 60 segundos para 1200 segundos.
+Clique em Apply e reinicie a conexão com a base de dados.
+
+*2. Executar o script*
+
+Após alterar os tempos limite, execute o ficheiro _mercadokwanza_dataset.sql_
+
+*3. Caso ocorra erro durante a execução*
+
+Devido ao elevado volume de dados gerados pelo dataset (milhares de clientes, vendas, itens de venda e registos de stock), alguns computadores podem não conseguir concluir a execução do script de uma só vez.
+
+Se isso acontecer, recomenda-se executar o script por partes, identificando o último bloco executado com sucesso e continuando a partir desse ponto.
+*4. Verificação Final*
+
+No final do ficheiro existe uma secção chamada VERIFICAÇÃO FINAL.
+
+Após a execução completa do script, execute essas consultas para confirmar que todos os dados foram importados corretamente.
+
+Os resultados obtidos devem corresponder aos valores apresentados no exemplo abaixo.
